@@ -1,0 +1,129 @@
+{
+ "mobile": {
+  "overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 20,
+   "y": 128.359375,
+   "width": 335,
+   "height": 136.734375
+  },
+  "button_box": {
+   "x": 20,
+   "y": 355.609375,
+   "width": 203.71875,
+   "height": 52
+  },
+  "banner_top": 493.796875,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 163,
+   "bad": []
+  },
+  "animations": 6,
+  "analytics_scripts": 0,
+  "prefs_open": true,
+  "essential_locked": "true",
+  "ana_toggled": "true",
+  "saved": "{\"essential\":true,\"analytics\":true,\"at\":\"2026-11-14T16:46:30.904Z\"}",
+  "banner_hidden_after_save": true,
+  "banner_stays_hidden_on_reload": true,
+  "reopen_from_footer": true,
+  "reopen_reflects_choice": "true",
+  "after_reject": false,
+  "focus_back_to_footer": "open-cookies",
+  "android_tab_click": [
+   true,
+   true
+  ],
+  "arrow_left_to_ios": [
+   true,
+   "tab-ios"
+  ],
+  "end_key": "tab-and",
+  "lang_toast": "\u7e41\u9ad4\u4e2d\u6587 is coming soon.",
+  "first_tab": "Skip to content",
+  "focus_outline": "solid 3px rgb(30, 58, 58)",
+  "faq_keyboard_open": true,
+  "text200_overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "text200_offenders": [],
+  "errors": [],
+  "external_requests": []
+ },
+ "desktop": {
+  "overflow": {
+   "sw": 1400,
+   "cw": 1400
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 140,
+   "y": 199.265625,
+   "width": 558.59375,
+   "height": 236.53125
+  },
+  "button_box": {
+   "x": 140,
+   "y": 498.25,
+   "width": 203.71875,
+   "height": 52
+  },
+  "banner_top": 613.015625,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 163,
+   "bad": []
+  },
+  "animations": 6,
+  "analytics_scripts": 0,
+  "accept_all": {
+   "essential": true,
+   "analytics": true,
+   "at": "2026-11-14T16:46:34.772Z"
+  },
+  "toast": "Your choice is saved.",
+  "errors": [],
+  "external_requests": []
+ },
+ "mobile-reduced": {
+  "overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 20,
+   "y": 128.359375,
+   "width": 335,
+   "height": 136.734375
+  },
+  "button_box": {
+   "x": 20,
+   "y": 355.609375,
+   "width": 203.71875,
+   "height": 52
+  },
+  "banner_top": 493.796875,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 163,
+   "bad": []
+  },
+  "animations": 0,
+  "analytics_scripts": 0,
+  "errors": [],
+  "external_requests": []
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "mobile": {
+  "overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 20,
+   "y": 128.359375,
+   "width": 335,
+   "height": 136.734375
+  },
+  "button_box": {
+   "x": 20,
+   "y": 355.609375,
+   "width": 203.71875,
+   "height": 52
+  },
+  "banner_top": 493.796875,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 167,
+   "bad": []
+  },
+  "animations": 6,
+  "analytics_scripts": 0,
+  "banner_texts": [
+   "Cookies on this page",
+   "Reject",
+   "Accept all",
+   "Settings"
+  ],
+  "prefs_open": true,
+  "essential_locked": "true",
+  "settings_texts": [
+   "Analytics (Google Analytics)",
+   "Helps us see which parts of the page are useful. Off until you accept.",
+   "Hide settings"
+  ],
+  "ana_toggled": "true",
+  "saved": "{\"essential\":true,\"analytics\":true,\"at\":\"2026-11-14T23:04:01.013Z\"}",
+  "banner_hidden_after_save": true,
+  "banner_stays_hidden_on_reload": true,
+  "reopen_from_footer": true,
+  "reopen_reflects_choice": "true",
+  "after_reject": false,
+  "focus_back_to_footer": "open-cookies",
+  "android_tab_click": [
+   true,
+   true
+  ],
+  "arrow_left_to_ios": [
+   true,
+   "tab-ios"
+  ],
+  "end_key": "tab-and",
+  "switch_to_hans": [
+   "zh-Hans",
+   "zh-Hans",
+   "\u6bcf\u5929\u4e00\u4e2a\u5c0f\u4e60\u60ef\uff0c\u8ba9\u8eab\u5fc3\u66f4\u5e73\u8861\u3002"
+  ],
+  "remembered_after_reload": "zh-Hans",
+  "switch_to_hant": [
+   "zh-Hant-HK",
+   "\u6bcf\u5929\u4e00\u500b\u5c0f\u7fd2\u6163\uff0c\u8b93\u8eab\u5fc3\u66f4\u5e73\u8861\u3002"
+  ],
+  "switch_to_en": [
+   "en",
+   "Feel more in balance, one small habit a day."
+  ],
+  "ph_toast_en": "Placeholder: WhatsApp group link to come.",
+  "lang_after_url": "en",
+  "first_tab": "Skip to content",
+  "focus_outline": "solid 3px rgb(30, 58, 58)",
+  "faq_keyboard_open": true,
+  "text200_overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "text200_offenders": [],
+  "html_lang": "en",
+  "banner_text": null,
+  "errors": [],
+  "external_requests": []
+ },
+ "desktop": {
+  "overflow": {
+   "sw": 1400,
+   "cw": 1400
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 140,
+   "y": 199.265625,
+   "width": 558.59375,
+   "height": 236.53125
+  },
+  "button_box": {
+   "x": 140,
+   "y": 498.25,
+   "width": 203.71875,
+   "height": 52
+  },
+  "banner_top": 613.015625,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 167,
+   "bad": []
+  },
+  "animations": 6,
+  "analytics_scripts": 0,
+  "accept_all": {
+   "essential": true,
+   "analytics": true,
+   "at": "2026-11-14T23:04:06.012Z"
+  },
+  "toast": "Your choice is saved.",
+  "html_lang": "en",
+  "banner_text": null,
+  "errors": [],
+  "external_requests": []
+ },
+ "mobile-reduced": {
+  "overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 20,
+   "y": 128.359375,
+   "width": 335,
+   "height": 136.734375
+  },
+  "button_box": {
+   "x": 20,
+   "y": 355.609375,
+   "width": 203.71875,
+   "height": 52
+  },
+  "banner_top": 493.796875,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 167,
+   "bad": []
+  },
+  "animations": 0,
+  "analytics_scripts": 0,
+  "html_lang": "en",
+  "banner_text": "Cookies on this page",
+  "errors": [],
+  "external_requests": []
+ }
+}

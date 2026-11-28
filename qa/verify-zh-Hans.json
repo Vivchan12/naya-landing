@@ -1,0 +1,161 @@
+{
+ "mobile": {
+  "overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 20,
+   "y": 127.75,
+   "width": 335,
+   "height": 91.625
+  },
+  "button_box": {
+   "x": 20,
+   "y": 284.484375,
+   "width": 149.90625,
+   "height": 52
+  },
+  "banner_top": 491.875,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 166,
+   "bad": []
+  },
+  "animations": 6,
+  "analytics_scripts": 0,
+  "banner_texts": [
+   "\u672c\u9875\u7684 Cookie",
+   "\u62d2\u7edd",
+   "\u5168\u90e8\u63a5\u53d7",
+   "\u8bbe\u7f6e"
+  ],
+  "prefs_open": true,
+  "essential_locked": "true",
+  "settings_texts": [
+   "\u5206\u6790\uff08Google Analytics\uff09",
+   "\u5e2e\u52a9\u6211\u4eec\u4e86\u89e3\u9875\u9762\u7684\u54ea\u4e9b\u90e8\u5206\u6709\u7528\u3002\u5728\u4f60\u63a5\u53d7\u4e4b\u524d\u4fdd\u6301\u5173\u95ed\u3002",
+   "\u6536\u8d77\u8bbe\u7f6e"
+  ],
+  "ana_toggled": "true",
+  "saved": "{\"essential\":true,\"analytics\":true,\"at\":\"2026-11-14T23:04:20.062Z\"}",
+  "banner_hidden_after_save": true,
+  "banner_stays_hidden_on_reload": true,
+  "reopen_from_footer": true,
+  "reopen_reflects_choice": "true",
+  "after_reject": false,
+  "focus_back_to_footer": "open-cookies",
+  "android_tab_click": [
+   true,
+   true
+  ],
+  "arrow_left_to_ios": [
+   true,
+   "tab-ios"
+  ],
+  "end_key": "tab-and",
+  "switch_to_hans": [
+   "zh-Hans",
+   "zh-Hans",
+   "\u6bcf\u5929\u4e00\u4e2a\u5c0f\u4e60\u60ef\uff0c\u8ba9\u8eab\u5fc3\u66f4\u5e73\u8861\u3002"
+  ],
+  "remembered_after_reload": "zh-Hans",
+  "switch_to_hant": [
+   "zh-Hant-HK",
+   "\u6bcf\u5929\u4e00\u500b\u5c0f\u7fd2\u6163\uff0c\u8b93\u8eab\u5fc3\u66f4\u5e73\u8861\u3002"
+  ],
+  "switch_to_en": [
+   "en",
+   "Feel more in balance, one small habit a day."
+  ],
+  "ph_toast_en": "Placeholder: WhatsApp group link to come.",
+  "lang_after_url": "zh-Hans",
+  "first_tab": "\u8df3\u5230\u4e3b\u8981\u5185\u5bb9",
+  "focus_outline": "solid 3px rgb(30, 58, 58)",
+  "faq_keyboard_open": true,
+  "text200_overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "text200_offenders": [],
+  "html_lang": "zh-Hans",
+  "banner_text": null,
+  "errors": [],
+  "external_requests": []
+ },
+ "desktop": {
+  "overflow": {
+   "sw": 1400,
+   "cw": 1400
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 140,
+   "y": 240.046875,
+   "width": 558.59375,
+   "height": 149.71875
+  },
+  "button_box": {
+   "x": 140,
+   "y": 454.875,
+   "width": 149.90625,
+   "height": 52
+  },
+  "banner_top": 578.640625,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 166,
+   "bad": []
+  },
+  "animations": 6,
+  "analytics_scripts": 0,
+  "accept_all": {
+   "essential": true,
+   "analytics": true,
+   "at": "2026-11-14T23:04:24.961Z"
+  },
+  "toast": "\u5df2\u4fdd\u5b58\u4f60\u7684\u9009\u62e9\u3002",
+  "html_lang": "zh-Hans",
+  "banner_text": null,
+  "errors": [],
+  "external_requests": []
+ },
+ "mobile-reduced": {
+  "overflow": {
+   "sw": 375,
+   "cw": 375
+  },
+  "banner_visible": true,
+  "h1_box": {
+   "x": 20,
+   "y": 127.75,
+   "width": 335,
+   "height": 91.625
+  },
+  "button_box": {
+   "x": 20,
+   "y": 284.484375,
+   "width": 149.90625,
+   "height": 52
+  },
+  "banner_top": 491.875,
+  "button_in_first_screen": true,
+  "button_not_covered_by_banner": true,
+  "h1_in_first_screen": true,
+  "contrast": {
+   "checked": 166,
+   "bad": []
+  },
+  "animations": 0,
+  "analytics_scripts": 0,
+  "html_lang": "zh-Hans",
+  "banner_text": "\u672c\u9875\u7684 Cookie",
+  "errors": [],
+  "external_requests": []
+ }
+}

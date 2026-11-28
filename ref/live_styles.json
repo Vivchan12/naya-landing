@@ -1,0 +1,26 @@
+{
+ "c": {
+  "rgb(0, 0, 0)": 171,
+  "rgba(0, 0, 0, 0)": 83,
+  "rgb(252, 229, 178)": 4,
+  "rgb(242, 242, 242)": 1,
+  "rgba(52, 62, 44, 0.22)": 1,
+  "rgb(30, 58, 58)": 4
+ },
+ "f": {
+  "\"Times New Roman\"|400|16px": 81,
+  "CormorantGaramond_600SemiBold, \"Songti TC\", \"Songti SC\", \"Noto Serif TC\", \"Noto Serif SC\", \"Noto Serif CJK TC\", \"Noto Serif CJK SC\", serif|400|64px": 1,
+  "CormorantGaramond_500Medium_Italic, \"Songti TC\", \"Songti SC\", \"Noto Serif TC\", \"Noto Serif SC\", \"Noto Serif CJK TC\", \"Noto Serif CJK SC\", serif|400|21px": 1,
+  "Mulish_700Bold, \"PingFang TC\", \"PingFang SC\", \"Noto Sans CJK TC\", \"Noto Sans CJK SC\", \"Microsoft JhengHei\", \"Microsoft YaHei\", sans-serif|400|12px": 1,
+  "Arial|400|13.3333px": 2,
+  "Mulish_600SemiBold, \"PingFang TC\", \"PingFang SC\", \"Noto Sans CJK TC\", \"Noto Sans CJK SC\", \"Microsoft JhengHei\", \"Microsoft YaHei\", sans-serif|400|16px": 1,
+  "Mulish_600SemiBold, \"PingFang TC\", \"PingFang SC\", \"Noto Sans CJK TC\", \"Noto Sans CJK SC\", \"Microsoft JhengHei\", \"Microsoft YaHei\", sans-serif|400|13px": 1
+ },
+ "fonts": [
+  "CormorantGaramond_600SemiBold normal loaded",
+  "CormorantGaramond_500Medium_Italic normal loaded",
+  "Mulish_500Medium normal unloaded",
+  "Mulish_600SemiBold normal loaded",
+  "Mulish_700Bold normal loaded"
+ ]
+}
