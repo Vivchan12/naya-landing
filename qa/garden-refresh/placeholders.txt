@@ -46,9 +46,11 @@ food.d3
 food.d4
 food.h2
 food.kicker
+food.kitchen
 food.lede
 food.shot
 food.support
+food.table
 food.tag
 foot.bug
 foot.disc
