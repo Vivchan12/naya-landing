@@ -1,0 +1,614 @@
+{
+  "home-en-1440": {
+    "lang": "en",
+    "h1": "Feel more in balance, one small habit a day.",
+    "overflow": 0,
+    "badgeVisible": 2,
+    "badgeIsLink": false,
+    "pwaLinks": [],
+    "banned": [],
+    "dashes": [],
+    "errors": [],
+    "external": [],
+    "food": {
+      "dishes": [
+        {
+          "left": 160,
+          "top": 3819.171875,
+          "right": 424,
+          "bottom": 4019.921875,
+          "width": 264,
+          "height": 200.75
+        },
+        {
+          "left": 438.390625,
+          "top": 3819.171875,
+          "right": 702.40625,
+          "bottom": 4019.921875,
+          "width": 264.015625,
+          "height": 200.75
+        },
+        {
+          "left": 160,
+          "top": 4034.3125,
+          "right": 424,
+          "bottom": 4205.890625,
+          "width": 264,
+          "height": 171.578125
+        },
+        {
+          "left": 438.390625,
+          "top": 4034.3125,
+          "right": 702.40625,
+          "bottom": 4205.890625,
+          "width": 264.015625,
+          "height": 171.578125
+        }
+      ],
+      "phone": {
+        "left": 737.59375,
+        "top": 3923.015625,
+        "right": 1009.59375,
+        "bottom": 4407.03125,
+        "width": 272,
+        "height": 484.015625
+      },
+      "kitchen": {
+        "left": 160,
+        "top": 3763.078125,
+        "right": 702.40625,
+        "bottom": 4205.890625,
+        "width": 542.40625,
+        "height": 442.8125
+      },
+      "table": {
+        "left": 737.59375,
+        "top": 3763.078125,
+        "right": 1280,
+        "bottom": 4407.03125,
+        "width": 542.40625,
+        "height": 643.953125
+      },
+      "intro": {
+        "left": 160,
+        "top": 3441.15625,
+        "right": 1280,
+        "bottom": 3724.6875,
+        "width": 1120,
+        "height": 283.53125
+      },
+      "section": {
+        "left": 0,
+        "top": 3337.15625,
+        "right": 1440,
+        "bottom": 4511.03125,
+        "width": 1440,
+        "height": 1173.875
+      },
+      "overflow": 0
+    },
+    "food_overlap": [],
+    "food_heads": {
+      "kitchen": null,
+      "table": null,
+      "h2": "Everyday \u517b\u751f, in the kitchen and at the table."
+    },
+    "text200_overflow": 0,
+    "food200_overflow": 0,
+    "reduced_anims": 0
+  },
+  "home-en-390": {
+    "lang": "en",
+    "h1": "Feel more in balance, one small habit a day.",
+    "overflow": 0,
+    "badgeVisible": 2,
+    "badgeIsLink": false,
+    "pwaLinks": [],
+    "banned": [],
+    "dashes": [],
+    "errors": [],
+    "external": [],
+    "food": {
+      "dishes": [
+        {
+          "left": 20,
+          "top": 6159.75,
+          "right": 187.796875,
+          "bottom": 6360.5,
+          "width": 167.796875,
+          "height": 200.75
+        },
+        {
+          "left": 202.1875,
+          "top": 6159.75,
+          "right": 370,
+          "bottom": 6360.5,
+          "width": 167.8125,
+          "height": 200.75
+        },
+        {
+          "left": 20,
+          "top": 6374.890625,
+          "right": 187.796875,
+          "bottom": 6573.65625,
+          "width": 167.796875,
+          "height": 198.765625
+        },
+        {
+          "left": 202.1875,
+          "top": 6374.890625,
+          "right": 370,
+          "bottom": 6573.65625,
+          "width": 167.8125,
+          "height": 198.765625
+        }
+      ],
+      "phone": {
+        "left": 20,
+        "top": 6761.4375,
+        "right": 292,
+        "bottom": 7245.453125,
+        "width": 272,
+        "height": 484.015625
+      },
+      "kitchen": {
+        "left": 20,
+        "top": 6111,
+        "right": 370,
+        "bottom": 6573.65625,
+        "width": 350,
+        "height": 462.65625
+      },
+      "table": {
+        "left": 20,
+        "top": 6608.84375,
+        "right": 370,
+        "bottom": 7245.453125,
+        "width": 350,
+        "height": 636.609375
+      },
+      "intro": {
+        "left": 20,
+        "top": 5633.828125,
+        "right": 370,
+        "bottom": 6079,
+        "width": 350,
+        "height": 445.171875
+      },
+      "section": {
+        "left": 0,
+        "top": 5577.828125,
+        "right": 390,
+        "bottom": 7301.453125,
+        "width": 390,
+        "height": 1723.625
+      },
+      "overflow": 0
+    },
+    "food_overlap": [],
+    "food_heads": {
+      "kitchen": null,
+      "table": null,
+      "h2": "Everyday \u517b\u751f, in the kitchen and at the table."
+    },
+    "text200_overflow": 0,
+    "food200_overflow": 0,
+    "reduced_anims": 0
+  },
+  "home-zh-Hant-HK-1440": {
+    "lang": "zh-Hant-HK",
+    "h1": "\u6bcf\u5929\u4e00\u500b\u5c0f\u7fd2\u6163\uff0c\u8b93\u8eab\u5fc3\u66f4\u5e73\u8861\u3002",
+    "overflow": 0,
+    "badgeVisible": 2,
+    "badgeIsLink": false,
+    "pwaLinks": [],
+    "banned": [],
+    "dashes": [],
+    "errors": [],
+    "external": [],
+    "food": {
+      "dishes": [
+        {
+          "left": 160,
+          "top": 3404.71875,
+          "right": 424,
+          "bottom": 3611.28125,
+          "width": 264,
+          "height": 206.5625
+        },
+        {
+          "left": 438.390625,
+          "top": 3404.71875,
+          "right": 702.40625,
+          "bottom": 3611.28125,
+          "width": 264.015625,
+          "height": 206.5625
+        },
+        {
+          "left": 160,
+          "top": 3625.671875,
+          "right": 424,
+          "bottom": 3800.65625,
+          "width": 264,
+          "height": 174.984375
+        },
+        {
+          "left": 438.390625,
+          "top": 3625.671875,
+          "right": 702.40625,
+          "bottom": 3800.65625,
+          "width": 264.015625,
+          "height": 174.984375
+        }
+      ],
+      "phone": {
+        "left": 737.59375,
+        "top": 3514.4375,
+        "right": 1009.59375,
+        "bottom": 3998.453125,
+        "width": 272,
+        "height": 484.015625
+      },
+      "kitchen": {
+        "left": 160,
+        "top": 3348.625,
+        "right": 702.40625,
+        "bottom": 3800.65625,
+        "width": 542.40625,
+        "height": 452.03125
+      },
+      "table": {
+        "left": 737.59375,
+        "top": 3348.625,
+        "right": 1280,
+        "bottom": 3998.453125,
+        "width": 542.40625,
+        "height": 649.828125
+      },
+      "intro": {
+        "left": 160,
+        "top": 3129.890625,
+        "right": 1280,
+        "bottom": 3310.234375,
+        "width": 1120,
+        "height": 180.34375
+      },
+      "section": {
+        "left": 0,
+        "top": 3025.890625,
+        "right": 1440,
+        "bottom": 4102.453125,
+        "width": 1440,
+        "height": 1076.5625
+      },
+      "overflow": 0
+    },
+    "food_overlap": [],
+    "food_heads": {
+      "kitchen": null,
+      "table": null,
+      "h2": "[placeholder]"
+    },
+    "text200_overflow": 0,
+    "food200_overflow": 0,
+    "reduced_anims": 0
+  },
+  "home-zh-Hant-HK-390": {
+    "lang": "zh-Hant-HK",
+    "h1": "\u6bcf\u5929\u4e00\u500b\u5c0f\u7fd2\u6163\uff0c\u8b93\u8eab\u5fc3\u66f4\u5e73\u8861\u3002",
+    "overflow": 0,
+    "badgeVisible": 2,
+    "badgeIsLink": false,
+    "pwaLinks": [],
+    "banned": [],
+    "dashes": [],
+    "errors": [],
+    "external": [],
+    "food": {
+      "dishes": [
+        {
+          "left": 20,
+          "top": 5132.796875,
+          "right": 187.796875,
+          "bottom": 5339.359375,
+          "width": 167.796875,
+          "height": 206.5625
+        },
+        {
+          "left": 202.1875,
+          "top": 5132.796875,
+          "right": 370,
+          "bottom": 5339.359375,
+          "width": 167.8125,
+          "height": 206.5625
+        },
+        {
+          "left": 20,
+          "top": 5353.75,
+          "right": 187.796875,
+          "bottom": 5528.734375,
+          "width": 167.796875,
+          "height": 174.984375
+        },
+        {
+          "left": 202.1875,
+          "top": 5353.75,
+          "right": 370,
+          "bottom": 5528.734375,
+          "width": 167.8125,
+          "height": 174.984375
+        }
+      ],
+      "phone": {
+        "left": 20,
+        "top": 5722.390625,
+        "right": 292,
+        "bottom": 6206.40625,
+        "width": 272,
+        "height": 484.015625
+      },
+      "kitchen": {
+        "left": 20,
+        "top": 5084.046875,
+        "right": 370,
+        "bottom": 5528.734375,
+        "width": 350,
+        "height": 444.6875
+      },
+      "table": {
+        "left": 20,
+        "top": 5563.921875,
+        "right": 370,
+        "bottom": 6206.40625,
+        "width": 350,
+        "height": 642.484375
+      },
+      "intro": {
+        "left": 20,
+        "top": 4884.40625,
+        "right": 370,
+        "bottom": 5052.046875,
+        "width": 350,
+        "height": 167.640625
+      },
+      "section": {
+        "left": 0,
+        "top": 4828.40625,
+        "right": 390,
+        "bottom": 6262.40625,
+        "width": 390,
+        "height": 1434
+      },
+      "overflow": 0
+    },
+    "food_overlap": [],
+    "food_heads": {
+      "kitchen": null,
+      "table": null,
+      "h2": "[placeholder]"
+    },
+    "text200_overflow": 0,
+    "food200_overflow": 0,
+    "reduced_anims": 0
+  },
+  "home-zh-Hans-1440": {
+    "lang": "zh-Hans",
+    "h1": "\u6bcf\u5929\u4e00\u4e2a\u5c0f\u4e60\u60ef\uff0c\u8ba9\u8eab\u5fc3\u66f4\u5e73\u8861\u3002",
+    "overflow": 0,
+    "badgeVisible": 2,
+    "badgeIsLink": false,
+    "pwaLinks": [],
+    "banned": [],
+    "dashes": [],
+    "errors": [],
+    "external": [],
+    "food": {
+      "dishes": [
+        {
+          "left": 160,
+          "top": 3404.71875,
+          "right": 424,
+          "bottom": 3611.28125,
+          "width": 264,
+          "height": 206.5625
+        },
+        {
+          "left": 438.390625,
+          "top": 3404.71875,
+          "right": 702.40625,
+          "bottom": 3611.28125,
+          "width": 264.015625,
+          "height": 206.5625
+        },
+        {
+          "left": 160,
+          "top": 3625.671875,
+          "right": 424,
+          "bottom": 3800.65625,
+          "width": 264,
+          "height": 174.984375
+        },
+        {
+          "left": 438.390625,
+          "top": 3625.671875,
+          "right": 702.40625,
+          "bottom": 3800.65625,
+          "width": 264.015625,
+          "height": 174.984375
+        }
+      ],
+      "phone": {
+        "left": 737.59375,
+        "top": 3514.4375,
+        "right": 1009.59375,
+        "bottom": 3998.453125,
+        "width": 272,
+        "height": 484.015625
+      },
+      "kitchen": {
+        "left": 160,
+        "top": 3348.625,
+        "right": 702.40625,
+        "bottom": 3800.65625,
+        "width": 542.40625,
+        "height": 452.03125
+      },
+      "table": {
+        "left": 737.59375,
+        "top": 3348.625,
+        "right": 1280,
+        "bottom": 3998.453125,
+        "width": 542.40625,
+        "height": 649.828125
+      },
+      "intro": {
+        "left": 160,
+        "top": 3129.890625,
+        "right": 1280,
+        "bottom": 3310.234375,
+        "width": 1120,
+        "height": 180.34375
+      },
+      "section": {
+        "left": 0,
+        "top": 3025.890625,
+        "right": 1440,
+        "bottom": 4102.453125,
+        "width": 1440,
+        "height": 1076.5625
+      },
+      "overflow": 0
+    },
+    "food_overlap": [],
+    "food_heads": {
+      "kitchen": null,
+      "table": null,
+      "h2": "[placeholder]"
+    },
+    "text200_overflow": 0,
+    "food200_overflow": 0,
+    "reduced_anims": 0
+  },
+  "home-zh-Hans-390": {
+    "lang": "zh-Hans",
+    "h1": "\u6bcf\u5929\u4e00\u4e2a\u5c0f\u4e60\u60ef\uff0c\u8ba9\u8eab\u5fc3\u66f4\u5e73\u8861\u3002",
+    "overflow": 0,
+    "badgeVisible": 2,
+    "badgeIsLink": false,
+    "pwaLinks": [],
+    "banned": [],
+    "dashes": [],
+    "errors": [],
+    "external": [],
+    "food": {
+      "dishes": [
+        {
+          "left": 20,
+          "top": 5132.796875,
+          "right": 187.796875,
+          "bottom": 5339.359375,
+          "width": 167.796875,
+          "height": 206.5625
+        },
+        {
+          "left": 202.1875,
+          "top": 5132.796875,
+          "right": 370,
+          "bottom": 5339.359375,
+          "width": 167.8125,
+          "height": 206.5625
+        },
+        {
+          "left": 20,
+          "top": 5353.75,
+          "right": 187.796875,
+          "bottom": 5528.734375,
+          "width": 167.796875,
+          "height": 174.984375
+        },
+        {
+          "left": 202.1875,
+          "top": 5353.75,
+          "right": 370,
+          "bottom": 5528.734375,
+          "width": 167.8125,
+          "height": 174.984375
+        }
+      ],
+      "phone": {
+        "left": 20,
+        "top": 5722.390625,
+        "right": 292,
+        "bottom": 6206.40625,
+        "width": 272,
+        "height": 484.015625
+      },
+      "kitchen": {
+        "left": 20,
+        "top": 5084.046875,
+        "right": 370,
+        "bottom": 5528.734375,
+        "width": 350,
+        "height": 444.6875
+      },
+      "table": {
+        "left": 20,
+        "top": 5563.921875,
+        "right": 370,
+        "bottom": 6206.40625,
+        "width": 350,
+        "height": 642.484375
+      },
+      "intro": {
+        "left": 20,
+        "top": 4884.40625,
+        "right": 370,
+        "bottom": 5052.046875,
+        "width": 350,
+        "height": 167.640625
+      },
+      "section": {
+        "left": 0,
+        "top": 4828.40625,
+        "right": 390,
+        "bottom": 6262.40625,
+        "width": 390,
+        "height": 1434
+      },
+      "overflow": 0
+    },
+    "food_overlap": [],
+    "food_heads": {
+      "kitchen": null,
+      "table": null,
+      "h2": "[placeholder]"
+    },
+    "text200_overflow": 0,
+    "food200_overflow": 0,
+    "reduced_anims": 0
+  },
+  "feedback-1440": {
+    "status": 200,
+    "overflow": 0,
+    "hasFormAction": true,
+    "beta": false
+  },
+  "feedback-390": {
+    "status": 200,
+    "overflow": 0,
+    "hasFormAction": true,
+    "beta": false
+  },
+  "bug-1440": {
+    "status": 200,
+    "overflow": 0,
+    "hasFormAction": true,
+    "beta": false
+  },
+  "bug-390": {
+    "status": 200,
+    "overflow": 0,
+    "hasFormAction": true,
+    "beta": false
+  }
+}

@@ -1,5 +1,7 @@
-# NAYA beta landing page
+# NAYA landing page
 
-The public landing page for the NAYA invite-only beta, served by GitHub Pages at https://nayawellness.app.
+The public marketing site for NAYA, served by GitHub Pages at https://nayawellness.app.
 
-`index.html` is a copy of `website/beta/index.html` from the NAYA app repo. Edit it there first, then copy it here.
+Edit source in `src/` (`body.html`, `naya.css`, `naya.js`, `i18n_zh.py`), then run `python3 build.py`. That writes self-contained `index.html` and `naya-beta.html` (kept in sync so older bookmarks still reach the current page). Chinese strings still waiting for a translation are marked `[placeholder]` in `src/i18n_zh.py`.
+
+`/feedback/` and `/bug/` are standalone form pages. They post to the existing Google Forms endpoints.
