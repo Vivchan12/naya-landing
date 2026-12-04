@@ -1,4 +1,4 @@
-/* NAYA beta forms. Sends answers to a Google Form in the background (no pop-up, no redirect).
+/* NAYA feedback and bug forms. Sends answers to a Google Form in the background (no pop-up, no redirect).
    Each form element carries data-action (the Google Form's formResponse URL) and data-fallback (its viewform URL).
    Each .field carries data-entry (the numeric Google entry id) and data-type. */
 (function () {
