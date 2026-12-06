@@ -6,95 +6,23 @@
     "badgeVisible": 2,
     "badgeIsLink": false,
     "pwaLinks": [],
+    "hasTerms": false,
+    "hasPhChip": false,
+    "consent": "We'll only email you about NAYA's launch. Unsubscribe anytime.",
     "banned": [],
     "dashes": [],
+    "placeholderHits": [],
+    "wechat": [],
     "errors": [],
     "external": [],
-    "food": {
-      "dishes": [
-        {
-          "left": 160,
-          "top": 3819.171875,
-          "right": 424,
-          "bottom": 4019.921875,
-          "width": 264,
-          "height": 200.75
-        },
-        {
-          "left": 438.390625,
-          "top": 3819.171875,
-          "right": 702.40625,
-          "bottom": 4019.921875,
-          "width": 264.015625,
-          "height": 200.75
-        },
-        {
-          "left": 160,
-          "top": 4034.3125,
-          "right": 424,
-          "bottom": 4205.890625,
-          "width": 264,
-          "height": 171.578125
-        },
-        {
-          "left": 438.390625,
-          "top": 4034.3125,
-          "right": 702.40625,
-          "bottom": 4205.890625,
-          "width": 264.015625,
-          "height": 171.578125
-        }
-      ],
-      "phone": {
-        "left": 737.59375,
-        "top": 3923.015625,
-        "right": 1009.59375,
-        "bottom": 4407.03125,
-        "width": 272,
-        "height": 484.015625
-      },
-      "kitchen": {
-        "left": 160,
-        "top": 3763.078125,
-        "right": 702.40625,
-        "bottom": 4205.890625,
-        "width": 542.40625,
-        "height": 442.8125
-      },
-      "table": {
-        "left": 737.59375,
-        "top": 3763.078125,
-        "right": 1280,
-        "bottom": 4407.03125,
-        "width": 542.40625,
-        "height": 643.953125
-      },
-      "intro": {
-        "left": 160,
-        "top": 3441.15625,
-        "right": 1280,
-        "bottom": 3724.6875,
-        "width": 1120,
-        "height": 283.53125
-      },
-      "section": {
-        "left": 0,
-        "top": 3337.15625,
-        "right": 1440,
-        "bottom": 4511.03125,
-        "width": 1440,
-        "height": 1173.875
-      },
-      "overflow": 0
-    },
-    "food_overlap": [],
-    "food_heads": {
-      "kitchen": null,
-      "table": null,
-      "h2": "Everyday \u517b\u751f, in the kitchen and at the table."
-    },
+    "metaDesc": "NAYA is a wellness companion inspired by Traditional Chinese Medicine, made for a busy working woman's day. Coming soon on the App Store for iPhone.",
+    "title": "NAYA: feel more in balance, one small habit a day",
     "text200_overflow": 0,
-    "food200_overflow": 0,
+    "emptyErr": "Please enter an email address.",
+    "errVisible": true,
+    "badErr": "That email doesn't look right.",
+    "submitErr": "We couldn't send that just now. Please try again, or email drink@herbxtea.com.",
+    "thanksHidden": true,
     "reduced_anims": 0
   },
   "home-en-390": {
@@ -104,95 +32,23 @@
     "badgeVisible": 2,
     "badgeIsLink": false,
     "pwaLinks": [],
+    "hasTerms": false,
+    "hasPhChip": false,
+    "consent": "We'll only email you about NAYA's launch. Unsubscribe anytime.",
     "banned": [],
     "dashes": [],
+    "placeholderHits": [],
+    "wechat": [],
     "errors": [],
     "external": [],
-    "food": {
-      "dishes": [
-        {
-          "left": 20,
-          "top": 6159.75,
-          "right": 187.796875,
-          "bottom": 6360.5,
-          "width": 167.796875,
-          "height": 200.75
-        },
-        {
-          "left": 202.1875,
-          "top": 6159.75,
-          "right": 370,
-          "bottom": 6360.5,
-          "width": 167.8125,
-          "height": 200.75
-        },
-        {
-          "left": 20,
-          "top": 6374.890625,
-          "right": 187.796875,
-          "bottom": 6573.65625,
-          "width": 167.796875,
-          "height": 198.765625
-        },
-        {
-          "left": 202.1875,
-          "top": 6374.890625,
-          "right": 370,
-          "bottom": 6573.65625,
-          "width": 167.8125,
-          "height": 198.765625
-        }
-      ],
-      "phone": {
-        "left": 20,
-        "top": 6761.4375,
-        "right": 292,
-        "bottom": 7245.453125,
-        "width": 272,
-        "height": 484.015625
-      },
-      "kitchen": {
-        "left": 20,
-        "top": 6111,
-        "right": 370,
-        "bottom": 6573.65625,
-        "width": 350,
-        "height": 462.65625
-      },
-      "table": {
-        "left": 20,
-        "top": 6608.84375,
-        "right": 370,
-        "bottom": 7245.453125,
-        "width": 350,
-        "height": 636.609375
-      },
-      "intro": {
-        "left": 20,
-        "top": 5633.828125,
-        "right": 370,
-        "bottom": 6079,
-        "width": 350,
-        "height": 445.171875
-      },
-      "section": {
-        "left": 0,
-        "top": 5577.828125,
-        "right": 390,
-        "bottom": 7301.453125,
-        "width": 390,
-        "height": 1723.625
-      },
-      "overflow": 0
-    },
-    "food_overlap": [],
-    "food_heads": {
-      "kitchen": null,
-      "table": null,
-      "h2": "Everyday \u517b\u751f, in the kitchen and at the table."
-    },
+    "metaDesc": "NAYA is a wellness companion inspired by Traditional Chinese Medicine, made for a busy working woman's day. Coming soon on the App Store for iPhone.",
+    "title": "NAYA: feel more in balance, one small habit a day",
     "text200_overflow": 0,
-    "food200_overflow": 0,
+    "emptyErr": "Please enter an email address.",
+    "errVisible": true,
+    "badErr": "That email doesn't look right.",
+    "submitErr": "We couldn't send that just now. Please try again, or email drink@herbxtea.com.",
+    "thanksHidden": true,
     "reduced_anims": 0
   },
   "home-zh-Hant-HK-1440": {
@@ -202,95 +58,18 @@
     "badgeVisible": 2,
     "badgeIsLink": false,
     "pwaLinks": [],
+    "hasTerms": false,
+    "hasPhChip": false,
+    "consent": "\u6211\u5011\u53ea\u6703\u5c31 NAYA \u63a8\u51fa\u7684\u6d88\u606f\u5411\u4f60\u767c\u4fe1\u3002\u4f60\u53ef\u96a8\u6642\u53d6\u6d88\u8a02\u95b1\u3002",
     "banned": [],
     "dashes": [],
+    "placeholderHits": [],
+    "wechat": [],
     "errors": [],
     "external": [],
-    "food": {
-      "dishes": [
-        {
-          "left": 160,
-          "top": 3404.71875,
-          "right": 424,
-          "bottom": 3611.28125,
-          "width": 264,
-          "height": 206.5625
-        },
-        {
-          "left": 438.390625,
-          "top": 3404.71875,
-          "right": 702.40625,
-          "bottom": 3611.28125,
-          "width": 264.015625,
-          "height": 206.5625
-        },
-        {
-          "left": 160,
-          "top": 3625.671875,
-          "right": 424,
-          "bottom": 3800.65625,
-          "width": 264,
-          "height": 174.984375
-        },
-        {
-          "left": 438.390625,
-          "top": 3625.671875,
-          "right": 702.40625,
-          "bottom": 3800.65625,
-          "width": 264.015625,
-          "height": 174.984375
-        }
-      ],
-      "phone": {
-        "left": 737.59375,
-        "top": 3514.4375,
-        "right": 1009.59375,
-        "bottom": 3998.453125,
-        "width": 272,
-        "height": 484.015625
-      },
-      "kitchen": {
-        "left": 160,
-        "top": 3348.625,
-        "right": 702.40625,
-        "bottom": 3800.65625,
-        "width": 542.40625,
-        "height": 452.03125
-      },
-      "table": {
-        "left": 737.59375,
-        "top": 3348.625,
-        "right": 1280,
-        "bottom": 3998.453125,
-        "width": 542.40625,
-        "height": 649.828125
-      },
-      "intro": {
-        "left": 160,
-        "top": 3129.890625,
-        "right": 1280,
-        "bottom": 3310.234375,
-        "width": 1120,
-        "height": 180.34375
-      },
-      "section": {
-        "left": 0,
-        "top": 3025.890625,
-        "right": 1440,
-        "bottom": 4102.453125,
-        "width": 1440,
-        "height": 1076.5625
-      },
-      "overflow": 0
-    },
-    "food_overlap": [],
-    "food_heads": {
-      "kitchen": null,
-      "table": null,
-      "h2": "[placeholder]"
-    },
+    "metaDesc": "NAYA \u662f\u4ee5\u4e2d\u91ab\u70ba\u672c\u7684\u990a\u751f\u5925\u4f34\uff0c\u70ba\u5fd9\u788c\u7684\u8077\u696d\u5973\u6027\u65e5\u5e38\u800c\u8a2d\u3002\u5373\u5c07\u5728 App Store \u63a8\u51fa iPhone \u7248\u672c\u3002",
+    "title": "NAYA\uff1a\u6bcf\u5929\u4e00\u500b\u5c0f\u7fd2\u6163\uff0c\u8b93\u8eab\u5fc3\u66f4\u5e73\u8861",
     "text200_overflow": 0,
-    "food200_overflow": 0,
     "reduced_anims": 0
   },
   "home-zh-Hant-HK-390": {
@@ -300,95 +79,18 @@
     "badgeVisible": 2,
     "badgeIsLink": false,
     "pwaLinks": [],
+    "hasTerms": false,
+    "hasPhChip": false,
+    "consent": "\u6211\u5011\u53ea\u6703\u5c31 NAYA \u63a8\u51fa\u7684\u6d88\u606f\u5411\u4f60\u767c\u4fe1\u3002\u4f60\u53ef\u96a8\u6642\u53d6\u6d88\u8a02\u95b1\u3002",
     "banned": [],
     "dashes": [],
+    "placeholderHits": [],
+    "wechat": [],
     "errors": [],
     "external": [],
-    "food": {
-      "dishes": [
-        {
-          "left": 20,
-          "top": 5132.796875,
-          "right": 187.796875,
-          "bottom": 5339.359375,
-          "width": 167.796875,
-          "height": 206.5625
-        },
-        {
-          "left": 202.1875,
-          "top": 5132.796875,
-          "right": 370,
-          "bottom": 5339.359375,
-          "width": 167.8125,
-          "height": 206.5625
-        },
-        {
-          "left": 20,
-          "top": 5353.75,
-          "right": 187.796875,
-          "bottom": 5528.734375,
-          "width": 167.796875,
-          "height": 174.984375
-        },
-        {
-          "left": 202.1875,
-          "top": 5353.75,
-          "right": 370,
-          "bottom": 5528.734375,
-          "width": 167.8125,
-          "height": 174.984375
-        }
-      ],
-      "phone": {
-        "left": 20,
-        "top": 5722.390625,
-        "right": 292,
-        "bottom": 6206.40625,
-        "width": 272,
-        "height": 484.015625
-      },
-      "kitchen": {
-        "left": 20,
-        "top": 5084.046875,
-        "right": 370,
-        "bottom": 5528.734375,
-        "width": 350,
-        "height": 444.6875
-      },
-      "table": {
-        "left": 20,
-        "top": 5563.921875,
-        "right": 370,
-        "bottom": 6206.40625,
-        "width": 350,
-        "height": 642.484375
-      },
-      "intro": {
-        "left": 20,
-        "top": 4884.40625,
-        "right": 370,
-        "bottom": 5052.046875,
-        "width": 350,
-        "height": 167.640625
-      },
-      "section": {
-        "left": 0,
-        "top": 4828.40625,
-        "right": 390,
-        "bottom": 6262.40625,
-        "width": 390,
-        "height": 1434
-      },
-      "overflow": 0
-    },
-    "food_overlap": [],
-    "food_heads": {
-      "kitchen": null,
-      "table": null,
-      "h2": "[placeholder]"
-    },
+    "metaDesc": "NAYA \u662f\u4ee5\u4e2d\u91ab\u70ba\u672c\u7684\u990a\u751f\u5925\u4f34\uff0c\u70ba\u5fd9\u788c\u7684\u8077\u696d\u5973\u6027\u65e5\u5e38\u800c\u8a2d\u3002\u5373\u5c07\u5728 App Store \u63a8\u51fa iPhone \u7248\u672c\u3002",
+    "title": "NAYA\uff1a\u6bcf\u5929\u4e00\u500b\u5c0f\u7fd2\u6163\uff0c\u8b93\u8eab\u5fc3\u66f4\u5e73\u8861",
     "text200_overflow": 0,
-    "food200_overflow": 0,
     "reduced_anims": 0
   },
   "home-zh-Hans-1440": {
@@ -398,95 +100,18 @@
     "badgeVisible": 2,
     "badgeIsLink": false,
     "pwaLinks": [],
+    "hasTerms": false,
+    "hasPhChip": false,
+    "consent": "\u6211\u4eec\u53ea\u4f1a\u5c31 NAYA \u63a8\u51fa\u7684\u6d88\u606f\u7ed9\u4f60\u53d1\u4fe1\u3002\u4f60\u53ef\u968f\u65f6\u53d6\u6d88\u8ba2\u9605\u3002",
     "banned": [],
     "dashes": [],
+    "placeholderHits": [],
+    "wechat": [],
     "errors": [],
     "external": [],
-    "food": {
-      "dishes": [
-        {
-          "left": 160,
-          "top": 3404.71875,
-          "right": 424,
-          "bottom": 3611.28125,
-          "width": 264,
-          "height": 206.5625
-        },
-        {
-          "left": 438.390625,
-          "top": 3404.71875,
-          "right": 702.40625,
-          "bottom": 3611.28125,
-          "width": 264.015625,
-          "height": 206.5625
-        },
-        {
-          "left": 160,
-          "top": 3625.671875,
-          "right": 424,
-          "bottom": 3800.65625,
-          "width": 264,
-          "height": 174.984375
-        },
-        {
-          "left": 438.390625,
-          "top": 3625.671875,
-          "right": 702.40625,
-          "bottom": 3800.65625,
-          "width": 264.015625,
-          "height": 174.984375
-        }
-      ],
-      "phone": {
-        "left": 737.59375,
-        "top": 3514.4375,
-        "right": 1009.59375,
-        "bottom": 3998.453125,
-        "width": 272,
-        "height": 484.015625
-      },
-      "kitchen": {
-        "left": 160,
-        "top": 3348.625,
-        "right": 702.40625,
-        "bottom": 3800.65625,
-        "width": 542.40625,
-        "height": 452.03125
-      },
-      "table": {
-        "left": 737.59375,
-        "top": 3348.625,
-        "right": 1280,
-        "bottom": 3998.453125,
-        "width": 542.40625,
-        "height": 649.828125
-      },
-      "intro": {
-        "left": 160,
-        "top": 3129.890625,
-        "right": 1280,
-        "bottom": 3310.234375,
-        "width": 1120,
-        "height": 180.34375
-      },
-      "section": {
-        "left": 0,
-        "top": 3025.890625,
-        "right": 1440,
-        "bottom": 4102.453125,
-        "width": 1440,
-        "height": 1076.5625
-      },
-      "overflow": 0
-    },
-    "food_overlap": [],
-    "food_heads": {
-      "kitchen": null,
-      "table": null,
-      "h2": "[placeholder]"
-    },
+    "metaDesc": "NAYA \u662f\u4ee5\u4e2d\u533b\u4e3a\u672c\u7684\u517b\u751f\u4f19\u4f34\uff0c\u4e3a\u5fd9\u788c\u7684\u804c\u4e1a\u5973\u6027\u65e5\u5e38\u800c\u8bbe\u3002\u5373\u5c06\u5728 App Store \u63a8\u51fa iPhone \u7248\u672c\u3002",
+    "title": "NAYA\uff1a\u6bcf\u5929\u4e00\u4e2a\u5c0f\u4e60\u60ef\uff0c\u8ba9\u8eab\u5fc3\u66f4\u5e73\u8861",
     "text200_overflow": 0,
-    "food200_overflow": 0,
     "reduced_anims": 0
   },
   "home-zh-Hans-390": {
@@ -496,119 +121,46 @@
     "badgeVisible": 2,
     "badgeIsLink": false,
     "pwaLinks": [],
+    "hasTerms": false,
+    "hasPhChip": false,
+    "consent": "\u6211\u4eec\u53ea\u4f1a\u5c31 NAYA \u63a8\u51fa\u7684\u6d88\u606f\u7ed9\u4f60\u53d1\u4fe1\u3002\u4f60\u53ef\u968f\u65f6\u53d6\u6d88\u8ba2\u9605\u3002",
     "banned": [],
     "dashes": [],
+    "placeholderHits": [],
+    "wechat": [],
     "errors": [],
     "external": [],
-    "food": {
-      "dishes": [
-        {
-          "left": 20,
-          "top": 5132.796875,
-          "right": 187.796875,
-          "bottom": 5339.359375,
-          "width": 167.796875,
-          "height": 206.5625
-        },
-        {
-          "left": 202.1875,
-          "top": 5132.796875,
-          "right": 370,
-          "bottom": 5339.359375,
-          "width": 167.8125,
-          "height": 206.5625
-        },
-        {
-          "left": 20,
-          "top": 5353.75,
-          "right": 187.796875,
-          "bottom": 5528.734375,
-          "width": 167.796875,
-          "height": 174.984375
-        },
-        {
-          "left": 202.1875,
-          "top": 5353.75,
-          "right": 370,
-          "bottom": 5528.734375,
-          "width": 167.8125,
-          "height": 174.984375
-        }
-      ],
-      "phone": {
-        "left": 20,
-        "top": 5722.390625,
-        "right": 292,
-        "bottom": 6206.40625,
-        "width": 272,
-        "height": 484.015625
-      },
-      "kitchen": {
-        "left": 20,
-        "top": 5084.046875,
-        "right": 370,
-        "bottom": 5528.734375,
-        "width": 350,
-        "height": 444.6875
-      },
-      "table": {
-        "left": 20,
-        "top": 5563.921875,
-        "right": 370,
-        "bottom": 6206.40625,
-        "width": 350,
-        "height": 642.484375
-      },
-      "intro": {
-        "left": 20,
-        "top": 4884.40625,
-        "right": 370,
-        "bottom": 5052.046875,
-        "width": 350,
-        "height": 167.640625
-      },
-      "section": {
-        "left": 0,
-        "top": 4828.40625,
-        "right": 390,
-        "bottom": 6262.40625,
-        "width": 390,
-        "height": 1434
-      },
-      "overflow": 0
-    },
-    "food_overlap": [],
-    "food_heads": {
-      "kitchen": null,
-      "table": null,
-      "h2": "[placeholder]"
-    },
+    "metaDesc": "NAYA \u662f\u4ee5\u4e2d\u533b\u4e3a\u672c\u7684\u517b\u751f\u4f19\u4f34\uff0c\u4e3a\u5fd9\u788c\u7684\u804c\u4e1a\u5973\u6027\u65e5\u5e38\u800c\u8bbe\u3002\u5373\u5c06\u5728 App Store \u63a8\u51fa iPhone \u7248\u672c\u3002",
+    "title": "NAYA\uff1a\u6bcf\u5929\u4e00\u4e2a\u5c0f\u4e60\u60ef\uff0c\u8ba9\u8eab\u5fc3\u66f4\u5e73\u8861",
     "text200_overflow": 0,
-    "food200_overflow": 0,
     "reduced_anims": 0
   },
   "feedback-1440": {
     "status": 200,
     "overflow": 0,
     "hasFormAction": true,
-    "beta": false
+    "beta": false,
+    "wechat": false
   },
   "feedback-390": {
     "status": 200,
     "overflow": 0,
     "hasFormAction": true,
-    "beta": false
+    "beta": false,
+    "wechat": false
   },
   "bug-1440": {
     "status": 200,
     "overflow": 0,
     "hasFormAction": true,
-    "beta": false
+    "beta": false,
+    "wechat": false
   },
   "bug-390": {
     "status": 200,
     "overflow": 0,
     "hasFormAction": true,
-    "beta": false
+    "beta": false,
+    "wechat": false
   }
 }

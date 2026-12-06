@@ -122,14 +122,18 @@
           <img class="store-badge" data-badge="zh-Hans" src="%%SVG:download-on-the-app-store-zh-Hans%%" width="150" height="50" alt="下载至 App Store" hidden data-ka="store.badgeHans">
         </div>
       </div></div>
-<div style="margin-top:1.3rem">
-  <p><span class="ph-chip" data-k="form.chip">Not connected yet</span></p>
-  <form class="notify" id="early-bird" action="#" method="post" aria-describedby="em-d-note">
+<div class="signup" style="margin-top:1.3rem">
+  <form class="notify" id="early-bird" method="post" novalidate aria-describedby="em-d-consent">
     <label class="sr" for="em-d" data-k="form.label">Email</label>
-    <input id="em-d" name="email" type="email" placeholder="Tell me when it's out" autocomplete="email" data-ka="form.input">
+    <input id="em-d" name="email" type="email" required autocomplete="email" placeholder="Tell me when it's out" data-ka="form.input" aria-describedby="em-d-err em-d-consent">
+    <input type="hidden" name="language" id="em-d-lang" value="en" autocomplete="off">
     <button class="btn btn-primary" type="submit" data-k="form.btn">Notify me</button>
   </form>
-  <p id="em-d-note" class="fp" data-k="form.note">This form does not send yet. It needs a list backend.</p>
+  <p id="em-d-err" class="form-err" hidden role="alert"></p>
+  <p id="em-d-consent" class="fp" data-k="form.consent">We'll only email you about NAYA's launch. Unsubscribe anytime.</p>
+  <div id="em-d-thanks" class="form-thanks" hidden tabindex="-1" role="status">
+    <p data-k="form.success">Thanks. We'll email you when NAYA is out.</p>
+  </div>
 </div>
 <p class="fp" data-k="offer.fp">Regular price: US$59.99 a year or US$12.99 a month. Prices are in US dollars and may vary a little by store and region.</p></div></div>
 </div></section>
@@ -168,16 +172,10 @@
 </aside>
 </div></section>
 
-<section class="sec" id="terms" aria-labelledby="h-terms"><div class="wrap">
-  <p class="kicker" data-k="terms.kicker">Legal</p>
-  <h2 id="h-terms" data-k="terms.h2">Terms of use</h2>
-  <p style="margin-top:1rem;max-width:44rem" data-k="terms.body"><span class="ph-chip">Coming soon</span> A terms of use text is not ready yet, and needs legal review.</p>
-</div></section>
-
 <section class="sec" id="faq" aria-labelledby="h-faq"><div class="wrap faq-grid">
   <div class="side"><p class="kicker" data-k="faq.kicker">FAQ</p><h2 id="h-faq" data-k="faq.h2">Questions</h2>
   <p data-k="faq.side">Still curious? Write to <a href="mailto:drink@herbxtea.com">drink@herbxtea.com</a>.</p></div>
-  <div class="faq"><details open><summary data-k="faq.q0">When will NAYA be available?</summary><p data-k="faq.a0">NAYA is coming soon on the App Store for iPhone. Google Play for Android will follow. We have not set a date yet, and we will not guess one.</p></details><details><summary data-k="faq.q1">Who is it for?</summary><p data-k="faq.a1">NAYA is made for a busy working woman's day: a rushed lunch, a late finish, and small habits that still fit. It is for everyone who wants a 养生 view of food and rest. Cycle questions only appear if they are relevant, and you can skip them.</p></details><details><summary data-k="faq.q2">Which countries?</summary><p data-k="faq.a2">We are starting in Hong Kong and Singapore, then Taiwan and Malaysia, and we also plan to be available in Australia, the United Kingdom and the United States. We are not launching in mainland China for now.</p></details><details><summary data-k="faq.q3">Is there a launch offer?</summary><p data-k="faq.a3">Yes. People who download in the first 30 days get NAYA free for six months. After that, you pay 30% off the yearly plan, about US$41.99 a year.</p></details><details><summary data-k="faq.q4">What does NAYA cost after the offer?</summary><p data-k="faq.a4">The regular price is US$59.99 a year or US$12.99 a month. With the launch offer, the yearly plan is about US$41.99 a year.</p></details><details><summary data-k="faq.q5">Which languages does it speak?</summary><p data-k="faq.a5">The app and this site are in English, <span lang="zh-Hant-HK">繁體中文</span> and <span lang="zh-Hans">简体中文</span>. You can switch any time in the app, under Profile.</p></details><details><summary data-k="faq.q6">How do recipes and eat-out picks work?</summary><p data-k="faq.a6">A short quiz finds your constitution. NAYA then suggests teas, recipes and eat-out ideas that suit you and the season. If you photograph a menu, NAYA can help you pick. These are everyday wellness ideas, not medical advice.</p></details><details><summary data-k="faq.q7">What happens to my photos and data?</summary><p data-k="faq.a7">Your garden, logs and settings can be saved to your account, so they stay with you if you change phones. You sign in with a code sent to your email, not a password. Check-in and menu photos are sent securely to prepare your reading or your picks, and NAYA does not keep the photos. You can delete your account and data in the app, or email <a href="mailto:drink@herbxtea.com">drink@herbxtea.com</a>. The privacy policy has the full details.</p></details><details><summary data-k="faq.q8">Is this medical advice?</summary><p data-k="faq.a8">No. NAYA shares everyday wellness ideas based on Traditional Chinese Medicine. It is not medical advice, and it does not replace a doctor. If you have a health concern, please see a doctor or another qualified professional. If you take medication, are pregnant or have a health condition, check with your doctor before trying a new herb.</p></details><details><summary data-k="faq.q9">How do I ask for a feature or report a problem?</summary><p data-k="faq.a9">Use Request a feature or Report a bug, linked in the footer. You can also email <a href="mailto:drink@herbxtea.com">drink@herbxtea.com</a>.</p></details></div>
+  <div class="faq"><details open><summary data-k="faq.q0">When will NAYA be available?</summary><p data-k="faq.a0">NAYA is coming soon on the App Store for iPhone. Google Play for Android will follow. We have not set a date yet, and we will not guess one.</p></details><details><summary data-k="faq.q1">Who is it for?</summary><p data-k="faq.a1">NAYA is made for a busy working woman's day: a rushed lunch, a late finish, and small habits that still fit. It is for everyone who wants a <span lang="zh-Hans">养生</span> view of food and rest. Cycle questions only appear if they are relevant, and you can skip them.</p></details><details><summary data-k="faq.q2">Which countries?</summary><p data-k="faq.a2">We are starting in Hong Kong and Singapore, then Taiwan and Malaysia, and we also plan to be available in Australia, the United Kingdom and the United States. We are not launching in mainland China for now.</p></details><details><summary data-k="faq.q3">Is there a launch offer?</summary><p data-k="faq.a3">Yes. People who download in the first 30 days get NAYA free for six months. After that, you pay 30% off the yearly plan, about US$41.99 a year.</p></details><details><summary data-k="faq.q4">What does NAYA cost after the offer?</summary><p data-k="faq.a4">The regular price is US$59.99 a year or US$12.99 a month. With the launch offer, the yearly plan is about US$41.99 a year.</p></details><details><summary data-k="faq.q5">Which languages does it speak?</summary><p data-k="faq.a5">The app and this site are in English, <span lang="zh-Hant-HK">繁體中文</span> and <span lang="zh-Hans">简体中文</span>. You can switch any time in the app, under Profile.</p></details><details><summary data-k="faq.q6">How do recipes and eat-out picks work?</summary><p data-k="faq.a6">A short quiz finds your constitution. NAYA then suggests teas, recipes and eat-out ideas that suit you and the season. If you photograph a menu, NAYA can help you pick. These are everyday wellness ideas, not medical advice.</p></details><details><summary data-k="faq.q7">What happens to my photos and data?</summary><p data-k="faq.a7">Your garden, logs and settings can be saved to your account, so they stay with you if you change phones. You sign in with a code sent to your email, not a password. Check-in and menu photos are sent securely to prepare your reading or your picks, and NAYA does not keep the photos. You can delete your account and data in the app, or email <a href="mailto:drink@herbxtea.com">drink@herbxtea.com</a>. The privacy policy has the full details.</p></details><details><summary data-k="faq.q8">Is this medical advice?</summary><p data-k="faq.a8">No. NAYA shares everyday wellness ideas based on Traditional Chinese Medicine. It is not medical advice, and it does not replace a doctor. If you have a health concern, please see a doctor or another qualified professional. If you take medication, are pregnant or have a health condition, check with your doctor before trying a new herb.</p></details><details><summary data-k="faq.q9">How do I ask for a feature or report a problem?</summary><p data-k="faq.a9">Use Request a feature or Report a bug, linked in the footer. You can also email <a href="mailto:drink@herbxtea.com">drink@herbxtea.com</a>.</p></details></div>
 </div></section>
 </main>
 
@@ -189,7 +187,6 @@
     </div>
     <nav aria-label="Footer" data-ka="foot.nav"><ul>
       <li><a href="#privacy" data-k="foot.privacy">Privacy</a></li>
-      <li><a href="#terms" data-k="foot.terms">Terms</a><span class="ph-chip" data-k="foot.termsChip">Coming soon</span></li>
       <li><a href="#disclaimer" data-k="foot.disc">Wellness disclaimer</a></li>
       <li><a href="/feedback/" data-k="foot.feedback">Request a feature</a></li>
       <li><a href="/bug/" data-k="foot.bug">Report a bug</a></li>

@@ -1,6 +1,5 @@
 (function(){
   "use strict";
-  // Mockup note: no Google Analytics code exists in this file. A real build would load it only when consent.analytics === true.
   var KEY = "naya-cookie-choice", LKEY = "naya-lang";
   var I18N = JSON.parse(document.getElementById("i18n").textContent);
   var LANGS = ["en", "zh-Hant-HK", "zh-Hans"];
@@ -35,6 +34,7 @@
     var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute("content", t("meta.desc"));
     document.querySelectorAll(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false"); });
     setBadges(lang);
+    var langField = document.getElementById("em-d-lang"); if (langField) langField.value = lang;
     showPrefs(!prefs.hidden);
     if (save){ try { localStorage.setItem(LKEY, lang); } catch(e){} }
   }
@@ -43,8 +43,6 @@
   });
 
   document.addEventListener("click", function(e){
-    var a = e.target.closest && e.target.closest("a[data-ph]");
-    if (a){ e.preventDefault(); say(t("js.ph").replace("{x}", a.getAttribute("data-ph"))); return; }
     var oc = e.target.closest && e.target.closest(".open-cookies, #open-cookies");
     if (oc){ open("footer", oc); }
   });
@@ -77,9 +75,52 @@
 
   var form = document.getElementById("early-bird");
   if (form){
+    var email = document.getElementById("em-d");
+    var errBox = document.getElementById("em-d-err");
+    var thanks = document.getElementById("em-d-thanks");
+    var consent = document.getElementById("em-d-consent");
+    var langField = document.getElementById("em-d-lang");
+    var sendBtn = form.querySelector("button[type=submit]");
+    function setErr(msg){
+      if (!errBox) return;
+      if (msg){ errBox.textContent = msg; errBox.hidden = false; if (email) email.setAttribute("aria-invalid","true"); }
+      else { errBox.textContent = ""; errBox.hidden = true; if (email) email.removeAttribute("aria-invalid"); }
+    }
+    function valid(){
+      var v = ((email && email.value) || "").trim();
+      if (!v){ setErr(t("form.invalid")); if (email) email.focus(); return false; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ setErr(t("form.invalidEmail")); if (email) email.focus(); return false; }
+      setErr("");
+      return true;
+    }
+    if (email) email.addEventListener("input", function(){ setErr(""); });
     form.addEventListener("submit", function(e){
       e.preventDefault();
-      say(t("js.formPending"));
+      if (sendBtn && sendBtn.disabled) return;
+      if (!valid()) return;
+      var action = form.getAttribute("data-action");
+      if (!action){ setErr(t("form.error")); return; }
+      if (langField) langField.value = cur;
+      var label = sendBtn.textContent;
+      sendBtn.disabled = true;
+      sendBtn.setAttribute("aria-busy","true");
+      sendBtn.textContent = t("form.sending");
+      var fd = new FormData();
+      fd.append(form.getAttribute("data-email-entry") || "email", email.value.trim());
+      fd.append(form.getAttribute("data-lang-entry") || "language", cur);
+      fetch(action, { method: "POST", mode: "no-cors", body: fd })
+        .then(function(){
+          form.hidden = true;
+          if (consent) consent.hidden = true;
+          setErr("");
+          if (thanks){ thanks.hidden = false; thanks.focus(); }
+        })
+        .catch(function(){
+          setErr(t("form.error"));
+          sendBtn.disabled = false;
+          sendBtn.removeAttribute("aria-busy");
+          sendBtn.textContent = label;
+        });
     });
   }
 

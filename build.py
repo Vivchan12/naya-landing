@@ -62,7 +62,7 @@ for L, code, idx in (('zh-Hant-HK', 'hk', 4), ('zh-Hans', 'sc', 2)):
     d = D[L]
     allt = ''.join(text_of(v) for v in d.values()) + '繁體中文简体中文語言语言養生养生'
     # also include English-page CJK (养生) and placeholder marker so it renders
-    allt += text_of(EN.get('hero.lede', '')) + text_of(EN.get('food.h2', '')) + text_of(EN.get('food.support', '')) + '[placeholder]占位預留'
+    allt += text_of(EN.get('hero.lede', '')) + text_of(EN.get('food.h2', '')) + text_of(EN.get('food.support', '')) + '占位預留'
     sans = cjk(allt)
     serif = cjk(''.join(text_of(d[k]) for k in serif_keys if k in d) + d.get('meta.title', '') + '養生养生NAYA')
     for name, ttc, chars in ((f'zh-{code}-sans', 'NotoSansCJK-Regular.ttc', sans),
@@ -143,7 +143,7 @@ html = f'''<!doctype html>
 </body>
 </html>
 '''
-# GitHub Pages serves index.html. Keep naya-beta.html in sync so old bookmarks do not show the previous beta draft.
+# GitHub Pages serves index.html. Keep naya-beta.html in sync so older bookmarks still reach the current page.
 for name in ('index.html', 'naya-beta.html'):
     (R / name).write_text(html, encoding='utf-8')
 json.dump(D, open(B / 'i18n.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
