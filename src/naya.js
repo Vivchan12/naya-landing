@@ -132,4 +132,85 @@
   if (!window.nayaConsent) open();
   if (location.hash === "#cookies") open("footer", document.getElementById("open-cookies"));
   window.nayaSetLang = setLang;
+
+  var navToggle = document.querySelector(".nav-toggle");
+  var navPanel = document.getElementById("site-nav");
+  function setNav(open){
+    if (!navToggle || !navPanel) return;
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navPanel.classList.toggle("is-open", open);
+  }
+  if (navToggle && navPanel){
+    navToggle.addEventListener("click", function(){
+      setNav(navToggle.getAttribute("aria-expanded") !== "true");
+    });
+    navPanel.querySelectorAll("a").forEach(function(a){
+      a.addEventListener("click", function(){ setNav(false); });
+    });
+    document.addEventListener("keydown", function(e){
+      if (e.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true"){
+        setNav(false);
+        navToggle.focus();
+      }
+    });
+    document.addEventListener("click", function(e){
+      if (navToggle.getAttribute("aria-expanded") !== "true") return;
+      if (navPanel.contains(e.target) || navToggle.contains(e.target)) return;
+      setNav(false);
+    });
+    window.addEventListener("resize", function(){
+      if (window.matchMedia("(min-width:901px)").matches) setNav(false);
+    });
+  }
+
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var skyStops = [
+    [0,    [255,246,222], [252,229,178]],
+    [0.28, [252,229,178], [246,201,138]],
+    [0.52, [246,201,138], [243,181,122]],
+    [0.74, [243,181,122], [237,179,154]],
+    [1,    [237,179,154], [230,176,154]]
+  ];
+  function mix(a, b, t){ return a.map(function(v, i){ return Math.round(v + (b[i] - v) * t); }); }
+  function rgb(c){ return "rgb(" + c[0] + "," + c[1] + "," + c[2] + ")"; }
+  function skyAt(p){
+    p = Math.max(0, Math.min(1, p));
+    for (var i = 1; i < skyStops.length; i++){
+      if (p <= skyStops[i][0] || i === skyStops.length - 1){
+        var a = skyStops[i - 1], b = skyStops[i];
+        var t = (p - a[0]) / ((b[0] - a[0]) || 1);
+        return [mix(a[1], b[1], t), mix(a[2], b[2], t)];
+      }
+    }
+  }
+  var skyTick = false;
+  function paintSky(){
+    skyTick = false;
+    if (reduceMotion.matches){
+      document.documentElement.style.removeProperty("--sky-a");
+      document.documentElement.style.removeProperty("--sky-b");
+      document.documentElement.style.removeProperty("--sun-y");
+      document.documentElement.style.removeProperty("--sun-o");
+      return;
+    }
+    var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    var p = window.scrollY / max;
+    var cols = skyAt(p);
+    var root = document.documentElement;
+    root.style.setProperty("--sky-a", rgb(cols[0]));
+    root.style.setProperty("--sky-b", rgb(cols[1]));
+    root.style.setProperty("--sun-y", (6 + p * 58).toFixed(2) + "%");
+    root.style.setProperty("--sun-o", (0.92 - p * 0.28).toFixed(3));
+    var navA = cols[0];
+    root.style.setProperty("--nav-bg", "rgba(" + Math.round(navA[0] * 0.18 + 252 * 0.82) + "," + Math.round(navA[1] * 0.18 + 236 * 0.82) + "," + Math.round(navA[2] * 0.18 + 214 * 0.82) + ",0.9)");
+  }
+  function requestSky(){
+    if (skyTick) return;
+    skyTick = true;
+    requestAnimationFrame(paintSky);
+  }
+  window.addEventListener("scroll", requestSky, { passive: true });
+  window.addEventListener("resize", requestSky);
+  if (reduceMotion.addEventListener) reduceMotion.addEventListener("change", requestSky);
+  paintSky();
 })();

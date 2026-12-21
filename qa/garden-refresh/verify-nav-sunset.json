@@ -1,0 +1,543 @@
+{
+ "en-1440": {
+  "overflow": 0,
+  "zoom200_overflow": 0,
+  "labels": [
+   [
+    "#day",
+    "A day with NAYA"
+   ],
+   [
+    "#food",
+    "Food"
+   ],
+   [
+    "#privacy",
+    "Privacy"
+   ],
+   [
+    "#faq",
+    "FAQ"
+   ],
+   [
+    "#early-bird",
+    "Join launch list"
+   ]
+  ],
+  "nav_aria": "Primary",
+  "toggle_aria": "Menu",
+  "targets": {
+   "#day": true,
+   "#food": true,
+   "#privacy": true,
+   "#faq": true,
+   "#early-bird": true
+  },
+  "jumps": {
+   "#day": {
+    "top": 88,
+    "navBottom": 76,
+    "hash": "#day",
+    "visible": true
+   },
+   "#food": {
+    "top": 181,
+    "navBottom": 76,
+    "hash": "#food",
+    "visible": true
+   },
+   "#privacy": {
+    "top": 646,
+    "navBottom": 76,
+    "hash": "#privacy",
+    "visible": true
+   },
+   "#faq": {
+    "top": 833,
+    "navBottom": 76,
+    "hash": "#faq",
+    "visible": true
+   },
+   "#early-bird": {
+    "top": 455,
+    "navBottom": 76,
+    "hash": "#early-bird",
+    "visible": true
+   }
+  },
+  "contrast_checked": 95,
+  "contrast_min": 5.31,
+  "contrast_fails": [],
+  "errors": []
+ },
+ "en-390": {
+  "overflow": 0,
+  "zoom200_overflow": 0,
+  "zoom200_menu_open_overflow": 0,
+  "labels": [
+   [
+    "#day",
+    "A day with NAYA"
+   ],
+   [
+    "#food",
+    "Food"
+   ],
+   [
+    "#privacy",
+    "Privacy"
+   ],
+   [
+    "#faq",
+    "FAQ"
+   ],
+   [
+    "#early-bird",
+    "Join launch list"
+   ]
+  ],
+  "nav_aria": "Primary",
+  "toggle_aria": "Menu",
+  "targets": {
+   "#day": true,
+   "#food": true,
+   "#privacy": true,
+   "#faq": true,
+   "#early-bird": true
+  },
+  "jumps": {
+   "#day": {
+    "top": 88,
+    "navBottom": 74,
+    "hash": "#day",
+    "visible": true,
+    "menuClosed": true
+   },
+   "#food": {
+    "top": 649,
+    "navBottom": 74,
+    "hash": "#food",
+    "visible": true,
+    "menuClosed": true
+   },
+   "#privacy": {
+    "top": 1582,
+    "navBottom": 74,
+    "hash": "#privacy",
+    "visible": false,
+    "menuClosed": true
+   },
+   "#faq": {
+    "top": 1793,
+    "navBottom": 74,
+    "hash": "#faq",
+    "visible": false,
+    "menuClosed": true
+   },
+   "#early-bird": {
+    "top": 1264,
+    "navBottom": 74,
+    "hash": "#early-bird",
+    "visible": false,
+    "menuClosed": true
+   }
+  },
+  "toggle_visible": true,
+  "toggle_box": {
+   "x": 278.671875,
+   "y": 14.390625,
+   "width": 91.328125,
+   "height": 44
+  },
+  "open_expanded": "true",
+  "open_controls": "site-nav",
+  "panel_visible_open": true,
+  "panel_link_heights": [
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44
+  ],
+  "esc_closed": true,
+  "esc_focus_toggle": true,
+  "outside_closed": true,
+  "lang_after_click": "zh-Hant-HK",
+  "contrast_checked": 95,
+  "contrast_min": 5.31,
+  "contrast_fails": [],
+  "errors": []
+ },
+ "zh-Hant-HK-1440": {
+  "overflow": 0,
+  "zoom200_overflow": 0,
+  "labels": [
+   [
+    "#day",
+    "NAYA 的一天"
+   ],
+   [
+    "#food",
+    "飲食"
+   ],
+   [
+    "#privacy",
+    "私隱"
+   ],
+   [
+    "#faq",
+    "常見問題"
+   ],
+   [
+    "#early-bird",
+    "加入推出名單"
+   ]
+  ],
+  "nav_aria": "主要導覽",
+  "toggle_aria": "選單",
+  "targets": {
+   "#day": true,
+   "#food": true,
+   "#privacy": true,
+   "#faq": true,
+   "#early-bird": true
+  },
+  "jumps": {
+   "#day": {
+    "top": 88,
+    "navBottom": 76,
+    "hash": "#day",
+    "visible": true
+   },
+   "#food": {
+    "top": 183,
+    "navBottom": 76,
+    "hash": "#food",
+    "visible": true
+   },
+   "#privacy": {
+    "top": 602,
+    "navBottom": 76,
+    "hash": "#privacy",
+    "visible": true
+   },
+   "#faq": {
+    "top": 774,
+    "navBottom": 76,
+    "hash": "#faq",
+    "visible": true
+   },
+   "#early-bird": {
+    "top": 420,
+    "navBottom": 76,
+    "hash": "#early-bird",
+    "visible": true
+   }
+  },
+  "contrast_checked": 95,
+  "contrast_min": 5.31,
+  "contrast_fails": [],
+  "errors": []
+ },
+ "zh-Hant-HK-390": {
+  "overflow": 0,
+  "zoom200_overflow": 0,
+  "zoom200_menu_open_overflow": 0,
+  "labels": [
+   [
+    "#day",
+    "NAYA 的一天"
+   ],
+   [
+    "#food",
+    "飲食"
+   ],
+   [
+    "#privacy",
+    "私隱"
+   ],
+   [
+    "#faq",
+    "常見問題"
+   ],
+   [
+    "#early-bird",
+    "加入推出名單"
+   ]
+  ],
+  "nav_aria": "主要導覽",
+  "toggle_aria": "選單",
+  "targets": {
+   "#day": true,
+   "#food": true,
+   "#privacy": true,
+   "#faq": true,
+   "#early-bird": true
+  },
+  "jumps": {
+   "#day": {
+    "top": 88,
+    "navBottom": 74,
+    "hash": "#day",
+    "visible": true,
+    "menuClosed": true
+   },
+   "#food": {
+    "top": 603,
+    "navBottom": 74,
+    "hash": "#food",
+    "visible": true,
+    "menuClosed": true
+   },
+   "#privacy": {
+    "top": 1512,
+    "navBottom": 74,
+    "hash": "#privacy",
+    "visible": false,
+    "menuClosed": true
+   },
+   "#faq": {
+    "top": 1702,
+    "navBottom": 74,
+    "hash": "#faq",
+    "visible": false,
+    "menuClosed": true
+   },
+   "#early-bird": {
+    "top": 1171,
+    "navBottom": 74,
+    "hash": "#early-bird",
+    "visible": false,
+    "menuClosed": true
+   }
+  },
+  "toggle_visible": true,
+  "toggle_box": {
+   "x": 288.046875,
+   "y": 14.390625,
+   "width": 81.953125,
+   "height": 44
+  },
+  "open_expanded": "true",
+  "open_controls": "site-nav",
+  "panel_visible_open": true,
+  "panel_link_heights": [
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44
+  ],
+  "esc_closed": true,
+  "esc_focus_toggle": true,
+  "outside_closed": true,
+  "lang_after_click": "zh-Hant-HK",
+  "contrast_checked": 95,
+  "contrast_min": 5.31,
+  "contrast_fails": [],
+  "errors": []
+ },
+ "zh-Hans-1440": {
+  "overflow": 0,
+  "zoom200_overflow": 0,
+  "labels": [
+   [
+    "#day",
+    "NAYA 的一天"
+   ],
+   [
+    "#food",
+    "饮食"
+   ],
+   [
+    "#privacy",
+    "隐私"
+   ],
+   [
+    "#faq",
+    "常见问题"
+   ],
+   [
+    "#early-bird",
+    "加入推出名单"
+   ]
+  ],
+  "nav_aria": "主导航",
+  "toggle_aria": "菜单",
+  "targets": {
+   "#day": true,
+   "#food": true,
+   "#privacy": true,
+   "#faq": true,
+   "#early-bird": true
+  },
+  "jumps": {
+   "#day": {
+    "top": 88,
+    "navBottom": 76,
+    "hash": "#day",
+    "visible": true
+   },
+   "#food": {
+    "top": 183,
+    "navBottom": 76,
+    "hash": "#food",
+    "visible": true
+   },
+   "#privacy": {
+    "top": 602,
+    "navBottom": 76,
+    "hash": "#privacy",
+    "visible": true
+   },
+   "#faq": {
+    "top": 774,
+    "navBottom": 76,
+    "hash": "#faq",
+    "visible": true
+   },
+   "#early-bird": {
+    "top": 420,
+    "navBottom": 76,
+    "hash": "#early-bird",
+    "visible": true
+   }
+  },
+  "contrast_checked": 95,
+  "contrast_min": 5.31,
+  "contrast_fails": [],
+  "errors": []
+ },
+ "zh-Hans-390": {
+  "overflow": 0,
+  "zoom200_overflow": 0,
+  "zoom200_menu_open_overflow": 0,
+  "labels": [
+   [
+    "#day",
+    "NAYA 的一天"
+   ],
+   [
+    "#food",
+    "饮食"
+   ],
+   [
+    "#privacy",
+    "隐私"
+   ],
+   [
+    "#faq",
+    "常见问题"
+   ],
+   [
+    "#early-bird",
+    "加入推出名单"
+   ]
+  ],
+  "nav_aria": "主导航",
+  "toggle_aria": "菜单",
+  "targets": {
+   "#day": true,
+   "#food": true,
+   "#privacy": true,
+   "#faq": true,
+   "#early-bird": true
+  },
+  "jumps": {
+   "#day": {
+    "top": 88,
+    "navBottom": 74,
+    "hash": "#day",
+    "visible": true,
+    "menuClosed": true
+   },
+   "#food": {
+    "top": 603,
+    "navBottom": 74,
+    "hash": "#food",
+    "visible": true,
+    "menuClosed": true
+   },
+   "#privacy": {
+    "top": 1512,
+    "navBottom": 74,
+    "hash": "#privacy",
+    "visible": false,
+    "menuClosed": true
+   },
+   "#faq": {
+    "top": 1702,
+    "navBottom": 74,
+    "hash": "#faq",
+    "visible": false,
+    "menuClosed": true
+   },
+   "#early-bird": {
+    "top": 1171,
+    "navBottom": 74,
+    "hash": "#early-bird",
+    "visible": false,
+    "menuClosed": true
+   }
+  },
+  "toggle_visible": true,
+  "toggle_box": {
+   "x": 288.046875,
+   "y": 14.390625,
+   "width": 81.953125,
+   "height": 44
+  },
+  "open_expanded": "true",
+  "open_controls": "site-nav",
+  "panel_visible_open": true,
+  "panel_link_heights": [
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44
+  ],
+  "esc_closed": true,
+  "esc_focus_toggle": true,
+  "outside_closed": true,
+  "lang_after_click": "zh-Hant-HK",
+  "contrast_checked": 95,
+  "contrast_min": 5.31,
+  "contrast_fails": [],
+  "errors": []
+ },
+ "reduced_motion": {
+  "sky_same": true,
+  "glow_before": [
+   "584.094px",
+   "matrix(1, 0, 0, 1, -272, -108.8)"
+  ],
+  "glow_after": [
+   "584.094px",
+   "matrix(1, 0, 0, 1, -272, -108.8)"
+  ],
+  "inline_vars": "",
+  "running_anims": 0,
+  "errors": []
+ },
+ "motion_on": {
+  "glow_top_start": [
+   "438.078px",
+   "6.00%"
+  ],
+  "after_scroll": [
+   "3084.06px",
+   "42.24%",
+   "rgba(251,228,199,0.9)"
+  ]
+ }
+}

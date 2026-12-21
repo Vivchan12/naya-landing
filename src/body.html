@@ -1,13 +1,25 @@
 <a class="skip" href="#main" data-k="skip">Skip to content</a>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
+<div class="sky" aria-hidden="true"><div class="sky-glow"></div></div>
 <header class="top">
   <div class="wrap hdr">
     <a class="brand" href="#top" aria-label="NAYA, back to top" data-ka="hdr.brand">
       <img src="%%IMG:logo%%" alt="" width="36" height="36">
       <b data-i18n-skip>NAYA</b>
     </a>
-    <div class="hdr-r">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-ka="nav.menuBtn">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      <span data-k="nav.menu">Menu</span>
+    </button>
+    <div class="hdr-r" id="site-nav">
+      <nav class="site-nav" aria-label="Primary" data-ka="nav.primary">
+        <a href="#day" data-k="nav.day">A day with NAYA</a>
+        <a href="#food" data-k="nav.food">Food</a>
+        <a href="#privacy" data-k="nav.privacy">Privacy</a>
+        <a href="#faq" data-k="nav.faq">FAQ</a>
+        <a class="nav-cta" href="#early-bird" data-k="nav.early">Join launch list</a>
+      </nav>
       <div class="lang" role="group" aria-label="Language / 語言 / 语言" data-i18n-skip>
         <button type="button" aria-pressed="true" lang="en" data-lang="en" aria-label="English">EN</button>
         <button type="button" aria-pressed="false" lang="zh-Hant-HK" data-lang="zh-Hant-HK" aria-label="繁體中文">繁</button>

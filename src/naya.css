@@ -21,7 +21,8 @@
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:var(--cream);color:var(--ink-2);font-family:var(--sans);font-weight:500;font-size:1.0625rem;line-height:1.6;overflow-wrap:break-word}
+html{background:var(--cream)}
+body{margin:0;background:transparent;color:var(--ink-2);position:relative;font-family:var(--sans);font-weight:500;font-size:1.0625rem;line-height:1.6;overflow-wrap:break-word}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
 h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--ink);line-height:1.12;margin:0;letter-spacing:-.005em}
@@ -44,10 +45,11 @@ p{margin:0}
 .btn-equal{background:var(--ink);color:var(--cream)}
 .link{background:none;border:0;padding:0;font:inherit;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .foot .link{color:var(--cream)}
-.paper{background:var(--paper)}
+.paper{background:transparent}
+.sec:not(.dark){background:transparent}
 .sec{padding:clamp(3.5rem,8vw,6.5rem) 0}
-section{scroll-margin-top:1rem}
-#early-bird,#cookies,#privacy,#disclaimer{scroll-margin-top:5rem}
+section{scroll-margin-top:5.5rem}
+#early-bird,#cookies,#privacy,#disclaimer,#day,#food,#faq{scroll-margin-top:5.5rem}
 
 /* header */
 .top{position:relative;z-index:4}
@@ -184,7 +186,7 @@ section{scroll-margin-top:1rem}
 .signup-block{max-width:42rem}
 .signup-block h2{margin:.7rem 0 1rem}
 .signup-lede{font-size:1.1rem;max-width:36rem}
-.fp{font-size:.9rem;margin-top:1rem;color:var(--muted)}
+.fp{font-size:.9rem;margin-top:1rem;color:var(--ink)}
 .notify{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem}
 .notify input{flex:1 1 14rem;min-height:3.25rem;border-radius:999px;border:2px solid var(--ink);background:var(--cream);padding:0 1.2rem;font:500 1rem var(--sans);color:var(--ink);min-width:0}
 .notify input::placeholder{color:var(--muted)}
@@ -211,7 +213,7 @@ section{scroll-margin-top:1rem}
 @media (max-width:47.99rem){.partner{grid-template-columns:minmax(0,1fr)}}
 
 .faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:3rem}
-.faq-grid .side{position:sticky;top:1.5rem;align-self:start}
+.faq-grid .side{position:sticky;top:5.5rem;align-self:start}
 .faq-grid h2{margin:.7rem 0 1rem}
 .faq details{border-bottom:1.5px solid var(--line)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1.1rem 0;font:600 1.35rem/1.25 var(--serif);color:var(--ink);min-height:3.25rem}
@@ -273,3 +275,38 @@ html:lang(zh) .faq summary{line-height:1.45}
 a,p,li,dd,h1,h2,h3{overflow-wrap:break-word}
 
 @media (max-width:700px){.lang button{padding:.65rem .7rem}}
+
+/* sunset sky: fixed behind the page. Static multi-stop gradient is the reduced-motion fallback. */
+.sky{position:absolute;left:0;right:0;top:0;height:100%;z-index:-1;pointer-events:none;overflow:hidden;
+  background:linear-gradient(180deg,#FFF6DE 0%,#FCE5B2 18%,#F6C98A 42%,#F3B57A 62%,#EDB39A 80%,#E6B09A 100%)}
+.sky-glow{position:absolute;left:62%;top:8%;width:min(52vw,34rem);height:min(52vw,34rem);border-radius:50%;
+  background:radial-gradient(circle,rgba(255,244,214,.85) 0%,rgba(246,201,138,.38) 42%,rgba(232,160,120,0) 70%);
+  transform:translate(-50%,-20%)}
+@media (prefers-reduced-motion:no-preference){
+  .sky-glow{top:var(--sun-y,6%)}
+}
+
+/* sticky top nav */
+.top{position:sticky;top:0;z-index:30;
+  background:var(--nav-bg,rgba(252,229,178,.88));
+  -webkit-backdrop-filter:blur(14px) saturate(1.15);
+  backdrop-filter:blur(14px) saturate(1.15);
+  border-bottom:1px solid rgba(30,58,58,.14)}
+.hdr{position:relative;flex-wrap:wrap}
+.site-nav{display:flex;align-items:center;gap:.15rem;flex-wrap:wrap;justify-content:flex-end}
+.site-nav a{display:inline-flex;align-items:center;min-height:44px;padding:.55rem .7rem;font:700 .95rem/1.2 var(--sans);color:var(--ink);text-decoration:none;border-radius:999px}
+.site-nav a:hover{background:rgba(30,58,58,.08)}
+.site-nav .nav-cta{background:var(--ink);color:var(--cream);padding:.55rem 1rem;margin-left:.25rem}
+.site-nav .nav-cta:hover{background:#15302F}
+.nav-toggle{display:none;align-items:center;gap:.45rem;min-height:44px;min-width:44px;padding:.45rem .8rem;border:1.5px solid var(--ink);border-radius:999px;background:rgba(254,242,214,.92);color:var(--ink);font:700 .95rem/1 var(--sans);cursor:pointer}
+.nav-toggle-bars{display:inline-block;width:1.05rem;height:.8rem;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:linear-gradient(var(--ink),var(--ink)) center/100% 2px no-repeat}
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .hdr-r{display:none;position:absolute;left:0;right:0;top:calc(100% + .35rem);flex-direction:column;align-items:stretch;gap:.6rem;
+    background:rgba(254,242,214,.97);border:1.5px solid var(--ink);border-radius:18px;padding:.7rem;box-shadow:0 14px 32px rgba(30,58,58,.18);z-index:31}
+  .hdr-r.is-open{display:flex}
+  .site-nav{flex-direction:column;align-items:stretch}
+  .site-nav a{justify-content:flex-start;min-height:44px;padding:.7rem .9rem}
+  .site-nav .nav-cta{margin-left:0;justify-content:center}
+  .hdr-r .lang{align-self:flex-start}
+}
